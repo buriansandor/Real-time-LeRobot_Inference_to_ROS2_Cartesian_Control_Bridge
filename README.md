@@ -28,6 +28,9 @@ Created by Sandor Burian with the help of GitHub Copilot (Claude Sonnet 4)
    <img src="https://img.shields.io/badge/doi-xxxx.xxx.xxx-inactive?logo=arxiv" alt="doi - xxxx.xxx.xxx">
    <img src="https://img.shields.io/badge/doi-xxxx.xxx.xxx-inactive?logo=researchgate" alt="doi - xxxx.xxx.xxx">
    <img src="https://img.shields.io/badge/doi-xxxx.xxx.xxx-inactive?logo=googlescholar" alt="doi - xxxx.xxx.xxx">-->
+   <a href="https://ieeexplore.ieee.org/document/11738560">
+    <img src="https://shields.io/badge/doi-xxxx.xxx.xxx-inactive?logo=ieee" alt="doi - 10.1109/SISY71351.2026.11738560">
+   </a>
 </p>
 <!--
 [![Model on HF](https://huggingface.co/datasets/huggingface/badges/resolve/main/model-on-hf-sm-dark.svg)]()
@@ -460,6 +463,28 @@ logging.basicConfig(level=logging.DEBUG)
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Cite this project like:
+Link: https://ieeexplore.ieee.org/document/11738560
+
+Plain text: 
+```
+S. Burian, P. Galambos and M. Kozlovszky, "Real-time LeRobot Inference to ROS2 Cartesian Control Bridge," 2026 IEEE 24th International Symposium on Intelligent Systems and Informatics (SISY), Pula, Croatia, 2026, pp. 151-156, doi: 10.1109/SISY71351.2026.11738560. keywords: {Robots;Bridges;Real-time systems;Timing;Hardware;Arm;Costing;Joints;Manipulators;Remote handling;real-time;Cartesian control;ROS 2;LeRobot;teleoperation;framework;interface;bridge;leader–follower},
+```
+
+BibTex:
+```
+@INPROCEEDINGS{11738560,
+  author={Burian, Sandor and Galambos, Péter and Kozlovszky, Miklos},
+  booktitle={2026 IEEE 24th International Symposium on Intelligent Systems and Informatics (SISY)}, 
+  title={Real-time LeRobot Inference to ROS2 Cartesian Control Bridge}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={151-156},
+  keywords={Robots;Bridges;Real-time systems;Timing;Hardware;Arm;Costing;Joints;Manipulators;Remote handling;real-time;Cartesian control;ROS 2;LeRobot;teleoperation;framework;interface;bridge;leader–follower},
+  doi={10.1109/SISY71351.2026.11738560}}
+```
 
 ## 🙏 Acknowledgments
 
