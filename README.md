@@ -29,7 +29,7 @@ Created by Sandor Burian with the help of GitHub Copilot (Claude Sonnet 4)
    <img src="https://img.shields.io/badge/doi-xxxx.xxx.xxx-inactive?logo=researchgate" alt="doi - xxxx.xxx.xxx">
    <img src="https://img.shields.io/badge/doi-xxxx.xxx.xxx-inactive?logo=googlescholar" alt="doi - xxxx.xxx.xxx">-->
    <a href="https://ieeexplore.ieee.org/document/11738560">
-    <img src="https://shields.io/badge/doi-xxxx.xxx.xxx-inactive?logo=ieee" alt="doi - 10.1109/SISY71351.2026.11738560">
+    <img src="https://shields.io/badge/doi-10.1109/SISY71351.2026.11738560-inactive?logo=ieee" alt="doi - 10.1109/SISY71351.2026.11738560">
    </a>
 </p>
 <!--
